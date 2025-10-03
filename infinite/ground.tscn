@@ -1,0 +1,23 @@
+[gd_scene load_steps=5 format=3 uid="uid://3wohrh548pv1"]
+
+[ext_resource type="Script" uid="uid://bqyvvajrl1y0l" path="res://ground_move.gd" id="1_t7tip"]
+[ext_resource type="Texture2D" uid="uid://e1y2nqkrl8gy" path="res://sprites/platforms.png" id="2_tv015"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_ve7e6"]
+size = Vector2(127.5, 30)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_01pq1"]
+atlas = ExtResource("2_tv015")
+region = Rect2(16.0791, 31.7146, 31.6611, 9.66183)
+
+[node name="Ground" type="StaticBody2D"]
+script = ExtResource("1_t7tip")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+position = Vector2(380, 397)
+shape = SubResource("RectangleShape2D_ve7e6")
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+position = Vector2(379, 400)
+scale = Vector2(4.09682, -3.8851)
+texture = SubResource("AtlasTexture_01pq1")
